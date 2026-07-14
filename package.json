@@ -1,0 +1,19 @@
+{
+  "name": "openai-chat-api",
+  "version": "1.0.0",
+  "description": "REST API for chatting with Cohere using Node.js and Express",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "cohere-ai": "^7.13.0"
+  }
+}
